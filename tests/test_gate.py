@@ -70,3 +70,9 @@ def test_cost_increase_blocks() -> None:
 
 def test_no_shared_cases_blocks() -> None:
     assert not compare(results({"a": 1.0}), results({"b": 1.0}))[0]
+
+
+def test_unmarking_a_critical_case_does_not_bypass_it() -> None:
+    ok, report = compare(results(BASE, critical=("c03",)), results({**BASE, "c03": 0.0}))
+    assert not ok
+    assert "critical case(s) not passing every sample: c03" in report
