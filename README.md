@@ -38,7 +38,7 @@ suite.toml + prompt.md + cases.jsonl
 | rule | why |
 |---|---|
 | a one-sided Wilcoxon signed-rank test over the per-case score changes gives p < 0.05, **and** the mean score fell at least 2 points | blocks real drops, not noise |
-| a case marked `"critical": true` fails any sample | some answers must never be wrong, however good the average |
+| a case marked `"critical": true` (in base or head) fails any sample | some answers must never be wrong, however good the average |
 | a case was removed from the suite | deleting the cases that fail is the easiest way to pass |
 | mean cost per case rose more than 10% | a cheaper-looking prompt can cost more in output tokens |
 

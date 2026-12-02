@@ -47,7 +47,10 @@ def compare(
     head_score = fmean(h[c]["score"] for c in shared)
     base_cost = fmean(b[c]["cost"] for c in shared)
     head_cost = fmean(h[c]["cost"] for c in shared)
-    critical = sorted(c for c in shared + added if h[c]["critical"] and h[c]["score"] < 1)
+    # the base's flag counts too: un-marking a failing case must not get it past the gate
+    critical = sorted(
+        c for c in shared + added if (h[c]["critical"] or b.get(c, {}).get("critical")) and h[c]["score"] < 1
+    )
 
     failures = []
     if removed:
