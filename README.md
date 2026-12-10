@@ -103,8 +103,8 @@ output_per_mtok = 20.0
 The example in `examples/triage/` holds 30 fictional support tickets for an invented invoicing app.
 Each is labelled with a category and a priority. Three of them are security incidents marked critical.
 
-**Status:** the example suite is not recorded yet. The first recording and the `evals` workflow below
-land together in the next PR.
+**Status:** recorded on 10 Dec 2026 with `claude-opus-5-5` (90 responses, mean score 95.6%). The workflow
+below runs as [`evals.yml`](.github/workflows/evals.yml) on any PR that changes the suite, its prompt or its cases.
 
 ### In GitHub Actions
 
