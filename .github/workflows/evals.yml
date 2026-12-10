@@ -1,0 +1,22 @@
+name: evals
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+    paths: [examples/triage/suite.toml, examples/triage/prompt.md, examples/triage/cases.jsonl]
+permissions:
+  contents: read            # no secrets: CI only replays committed recordings
+jobs:
+  evalgate:
+    # a reviewer can accept a known regression with the label; the decision stays visible on the PR
+    if: ${{ !contains(github.event.pull_request.labels.*.name, 'evalgate:accept') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with: { fetch-depth: 0 }
+      - uses: astral-sh/setup-uv@v10.3.3
+      - run: uv venv && uv pip install -e .
+      - run: git worktree add /tmp/base "origin/$GITHUB_BASE_REF"
+      - run: .venv/bin/evalgate run /tmp/base/examples/triage/suite.toml -o base.json
+      - run: .venv/bin/evalgate run examples/triage/suite.toml -o head.json
+      - run: .venv/bin/evalgate compare base.json head.json | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash         # -eo pipefail: a block still fails the step
