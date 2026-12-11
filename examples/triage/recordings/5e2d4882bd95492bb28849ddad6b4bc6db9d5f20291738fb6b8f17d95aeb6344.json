@@ -1,0 +1,29 @@
+{
+  "case": "t44",
+  "sample": 1,
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 4000,
+    "output_config": {
+      "effort": "low"
+    },
+    "system": "You triage support tickets for Ledgerly, an invoicing app for small businesses.\n\nReply with one JSON object and nothing else: {\"category\": ..., \"priority\": ...}\n\ncategory, pick one:\n- \"billing\": charges, refunds, plans, receipts, prices\n- \"bug\": the product does something wrong (including a defect that caused a wrong charge)\n- \"account\": logins, users, roles, workspace settings\n- \"security\": phishing, account takeover, data shown to the wrong customer, security features\n- \"feature_request\": something the product does not do yet\n\npriority, pick one:\n- \"urgent\": money lost or charged wrongly right now, data exposed, account taken over, phishing or someone trying to get a customer's codes, passwords or card details, or the customer cannot use the product at all\n- \"normal\": something is broken but has a workaround, or a question blocks their work\n- \"low\": feature requests, cosmetic issues, general questions\n\nThe customer's tone never changes the priority. If a ticket has two issues, the more serious one decides both fields.\n",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can I get an invoice made out to my company name instead of my personal name for the last payment?"
+      }
+    ]
+  },
+  "response": {
+    "text": "{\"category\": \"billing\", \"priority\": \"low\"}",
+    "stop_reason": "end_turn",
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 366,
+      "output_tokens": 87
+    },
+    "request_id": "req_011Chu149wri61SGNpJcEC6i",
+    "latency_s": 1.777
+  }
+}

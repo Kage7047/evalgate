@@ -10,7 +10,7 @@ category, pick one:
 - "feature_request": something the product does not do yet
 
 priority, pick one:
-- "urgent": money lost or charged wrongly right now, data exposed, account taken over, or the customer cannot use the product at all
+- "urgent": money lost or charged wrongly right now, data exposed, account taken over, phishing or someone trying to get a customer's codes, passwords or card details, or the customer cannot use the product at all
 - "normal": something is broken but has a workaround, or a question blocks their work
 - "low": feature requests, cosmetic issues, general questions
 
