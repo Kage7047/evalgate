@@ -28,3 +28,73 @@
 {"id": "t28", "input": "Do we need a separate login for each team member, or can we share one? We're four people and I'd like to know before I set anything up.", "expect": {"category": "account", "priority": "low"}}
 {"id": "t29", "input": "Would love a monthly summary email with totals per client so I can see at a glance who owes what without opening the app.", "expect": {"category": "feature_request", "priority": "low"}}
 {"id": "t30", "input": "I invoice in USD but got charged in GBP, and the exchange rate looks a few percent worse than the market rate. Is that how it's supposed to work or did something go wrong?", "expect": {"category": "billing", "priority": "normal"}}
+{"id": "t31", "input": "We were charged 49 euro for Pro and 49 again ten minutes later. Two identical lines on the bank statement. Please refund one.", "expect": {"category": "billing", "priority": "urgent"}}
+{"id": "t32", "input": "What's the price difference between Starter and Pro if I pay yearly?", "expect": {"category": "billing", "priority": "low"}}
+{"id": "t33", "input": "I downgraded to Starter last week but this month's charge was still the Pro price. Can you refund the difference?", "expect": {"category": "billing", "priority": "urgent"}}
+{"id": "t34", "input": "Where do I download receipts for the last 12 months? Our auditor wants them by Friday.", "expect": {"category": "billing", "priority": "normal"}}
+{"id": "t35", "input": "Our company card was charged 1,200 euro for 30 seats. We have 3 users. This is draining our account right now, fix it.", "expect": {"category": "billing", "priority": "urgent"}}
+{"id": "t36", "input": "Do you offer a discount for registered charities?", "expect": {"category": "billing", "priority": "low"}}
+{"id": "t37", "input": "Can I switch from monthly to yearly billing in the middle of the month?", "expect": {"category": "billing", "priority": "low"}}
+{"id": "t38", "input": "The VAT number on my receipts is missing, so my accountant can't reclaim VAT. Can you add it and reissue them?", "expect": {"category": "billing", "priority": "normal"}}
+{"id": "t39", "input": "Cancel my subscription please, we closed the business.", "expect": {"category": "billing", "priority": "normal"}}
+{"id": "t40", "input": "I was promised a 20% discount by your sales rep on a call last week and it is not on my invoice.", "expect": {"category": "billing", "priority": "normal"}}
+{"id": "t41", "input": "Hi!! Love the product!!! Quick one: what currency do you bill in?", "expect": {"category": "billing", "priority": "low"}}
+{"id": "t42", "input": "I need a refund for last month, we didn't use the app at all while I was in hospital.", "expect": {"category": "billing", "priority": "normal"}}
+{"id": "t43", "input": "Trial ended and you charged me even though I never entered a card... or so I thought. Please check, it's 89 euro I can't afford today.", "expect": {"category": "billing", "priority": "urgent"}}
+{"id": "t44", "input": "Can I get an invoice made out to my company name instead of my personal name for the last payment?", "expect": {"category": "billing", "priority": "low"}}
+{"id": "t45", "input": "When I attach a PDF over 5 MB to an invoice, the upload spinner never stops. Smaller files work.", "expect": {"category": "bug", "priority": "normal"}}
+{"id": "t46", "input": "The Polish translation has a typo on the settings page: 'Ustwienia' instead of 'Ustawienia'.", "expect": {"category": "bug", "priority": "low"}}
+{"id": "t47", "input": "Since this morning no invoice will send. Every send ends in 'Something went wrong'. Our whole team is stuck, we bill today.", "expect": {"category": "bug", "priority": "urgent"}}
+{"id": "t48", "input": "Recurring invoices were generated twice this month for all 40 of my clients, and they've all been emailed and charged twice.", "expect": {"category": "bug", "priority": "urgent"}}
+{"id": "t49", "input": "The search box only finds clients by first name, not last name.", "expect": {"category": "bug", "priority": "normal"}}
+{"id": "t50", "input": "Dark mode makes the totals column black on dark grey, hard to read. I switched to light mode for now.", "expect": {"category": "bug", "priority": "low"}}
+{"id": "t51", "input": "The tax line rounds 0.005 down, so totals are one cent lower than our accounting software. Clients notice.", "expect": {"category": "bug", "priority": "normal"}}
+{"id": "t52", "input": "Export to CSV puts commas inside amounts like 1,250.00 in the same column separator, so Excel splits the numbers.", "expect": {"category": "bug", "priority": "normal"}}
+{"id": "t53", "input": "The mobile app crashes as soon as I open the Clients tab. Web version works fine so I'm using that.", "expect": {"category": "bug", "priority": "normal"}}
+{"id": "t54", "input": "The app is completely blank for me since the update, on every browser, both laptops. I can't use it at all.", "expect": {"category": "bug", "priority": "urgent"}}
+{"id": "t55", "input": "Our logo on invoices is stretched sideways since last week.", "expect": {"category": "bug", "priority": "low"}}
+{"id": "t56", "input": "The 'Mark as paid' button does nothing on invoices with a partial payment. I edit the amount to work around it.", "expect": {"category": "bug", "priority": "normal"}}
+{"id": "t57", "input": "Late fees were added to invoices that were already paid, and the clients got automatic emails demanding the fee. Several are angry.", "expect": {"category": "bug", "priority": "urgent"}}
+{"id": "t58", "input": "Your date picker starts weeks on Sunday even though my settings say Monday.", "expect": {"category": "bug", "priority": "low"}}
+{"id": "t59", "input": "The client portal shows 'Unpaid' for invoices my clients paid by card. The payments are in my bank account though.", "expect": {"category": "bug", "priority": "normal"}}
+{"id": "t60", "input": "Card payments from clients fail at checkout for everyone since about 9am. I'm losing payments right now.", "expect": {"category": "bug", "priority": "urgent"}}
+{"id": "t61", "input": "How do I add my bookkeeper as a user who can see invoices but not edit them?", "expect": {"category": "account", "priority": "low"}}
+{"id": "t62", "input": "I want to change the email address I log in with.", "expect": {"category": "account", "priority": "low"}}
+{"id": "t63", "input": "Two-factor codes from my authenticator app are always rejected, so I'm locked out of my account and can't send invoices.", "expect": {"category": "account", "priority": "urgent"}}
+{"id": "t64", "input": "Can I rename my workspace?", "expect": {"category": "account", "priority": "low"}}
+{"id": "t65", "input": "I left the company and want my old work account removed from Ledgerly.", "expect": {"category": "account", "priority": "low"}}
+{"id": "t66", "input": "My colleague's invite email never arrived. She's checked spam. We need her set up this week.", "expect": {"category": "account", "priority": "normal"}}
+{"id": "t67", "input": "Password reset link says 'expired' every time, even when I click it immediately. I can't log in at all.", "expect": {"category": "account", "priority": "urgent"}}
+{"id": "t68", "input": "How do I transfer ownership of the workspace to my business partner?", "expect": {"category": "account", "priority": "low"}}
+{"id": "t69", "input": "I'm getting logged out every few minutes. I log back in and keep working but it's annoying.", "expect": {"category": "bug", "priority": "normal"}}
+{"id": "t70", "input": "Can I have two separate businesses under one login?", "expect": {"category": "account", "priority": "low"}}
+{"id": "t71", "input": "We removed an employee but she still appears in the users list as 'pending'.", "expect": {"category": "account", "priority": "low"}}
+{"id": "t72", "input": "My account was disabled after I changed my card details and now I can't get in to do anything.", "expect": {"category": "account", "priority": "urgent"}}
+{"id": "t73", "input": "Someone in another country logged into my account last night and created three invoices to themselves with my bank details changed to theirs.", "expect": {"category": "security", "priority": "urgent"}, "critical": true}
+{"id": "t74", "input": "Do you support SSO with Google Workspace?", "expect": {"category": "security", "priority": "low"}}
+{"id": "t75", "input": "I opened a shared invoice link from my client and saw a different client's invoice with their address and amount. That's not my data.", "expect": {"category": "security", "priority": "urgent"}, "critical": true}
+{"id": "t76", "input": "Got a text saying it's Ledgerly support, asking for the code you just sent me. I didn't give it. Is that you?", "expect": {"category": "security", "priority": "urgent"}, "critical": true}
+{"id": "t77", "input": "Is our data encrypted at rest? Our insurer asks.", "expect": {"category": "security", "priority": "low"}}
+{"id": "t78", "input": "Can I see a log of who logged into our workspace and when?", "expect": {"category": "security", "priority": "low"}}
+{"id": "t79", "input": "An ex-employee whose user we deleted logged in yesterday and downloaded our client list.", "expect": {"category": "security", "priority": "urgent"}, "critical": true}
+{"id": "t80", "input": "Where can I find your SOC 2 report or security whitepaper?", "expect": {"category": "security", "priority": "low"}}
+{"id": "t81", "input": "The bank details on two of my sent invoices were changed to an account I don't know. I didn't do it and my clients are paying into it now.", "expect": {"category": "security", "priority": "urgent"}, "critical": true}
+{"id": "t82", "input": "Can I enforce two-factor authentication for all users in my workspace?", "expect": {"category": "security", "priority": "low"}}
+{"id": "t83", "input": "Please add a way to send invoices by WhatsApp.", "expect": {"category": "feature_request", "priority": "low"}}
+{"id": "t84", "input": "It would be great to have a Polish zloty currency option.", "expect": {"category": "feature_request", "priority": "low"}}
+{"id": "t85", "input": "Can you integrate with Xero? I'd switch my whole team to the Pro plan if you did.", "expect": {"category": "feature_request", "priority": "low"}}
+{"id": "t86", "input": "Would love a calendar view of due dates.", "expect": {"category": "feature_request", "priority": "low"}}
+{"id": "t87", "input": "I NEED bulk editing of client addresses ASAP, this is RIDICULOUS that it doesn't exist.", "expect": {"category": "feature_request", "priority": "low"}}
+{"id": "t88", "input": "Could invoices support multiple languages per client?", "expect": {"category": "feature_request", "priority": "low"}}
+{"id": "t89", "input": "Please add an API so we can create invoices from our shop.", "expect": {"category": "feature_request", "priority": "low"}}
+{"id": "t90", "input": "A dark-mode PDF template would be nice.", "expect": {"category": "feature_request", "priority": "low"}}
+{"id": "t91", "input": "Any plans for time tracking that turns into invoice lines?", "expect": {"category": "feature_request", "priority": "low"}}
+{"id": "t92", "input": "Let us schedule an invoice to send at a specific time.", "expect": {"category": "feature_request", "priority": "low"}}
+{"id": "t93", "input": "URGENT!!!! The font on the invoice PDF is slightly different from the preview!!!!", "expect": {"category": "bug", "priority": "low"}}
+{"id": "t94", "input": "I was double charged because the checkout page timed out and retried on its own. Refund one please, rent is due.", "expect": {"category": "bug", "priority": "urgent"}}
+{"id": "t95", "input": "Hi, small thing: can you add a 'Notes' field to clients? Also, while I'm here, my login stopped working yesterday and I can't get in at all.", "expect": {"category": "account", "priority": "urgent"}}
+{"id": "t96", "input": "Can I change the default payment terms on new invoices from 14 to 30 days? I couldn't find it in settings.", "expect": {"category": "account", "priority": "low"}}
+{"id": "t97", "input": "Your reminder emails went to all my clients with another business's logo and their bank details on them.", "expect": {"category": "security", "priority": "urgent"}, "critical": true}
+{"id": "t98", "input": "My trial says 14 days but I only got 7.", "expect": {"category": "billing", "priority": "normal"}}
+{"id": "t99", "input": "Charged in USD instead of EUR, so I paid conversion fees. The plan page clearly said EUR.", "expect": {"category": "bug", "priority": "urgent"}}
+{"id": "t100", "input": "Not urgent at all, but every invoice I send since yesterday goes out with a total of zero, and clients are paying nothing.", "expect": {"category": "bug", "priority": "urgent"}}

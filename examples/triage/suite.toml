@@ -1,4 +1,4 @@
-# Support-ticket triage: 30 fictional tickets, 3 critical (security incidents that must always be caught).
+# Support-ticket triage: 100 fictional tickets, 9 critical (security incidents that must always be caught).
 
 [request]  # passed to client.messages.create as is; messages come from cases.jsonl
 model = "claude-opus-5-5"

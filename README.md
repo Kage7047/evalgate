@@ -100,10 +100,12 @@ input_per_mtok = 4.0
 output_per_mtok = 20.0
 ```
 
-The example in `examples/triage/` holds 30 fictional support tickets for an invented invoicing app.
-Each is labelled with a category and a priority. Three of them are security incidents marked critical.
+The example in `examples/triage/` holds 100 fictional support tickets for an invented invoicing app.
+Each is labelled with a category and a priority. Nine of them are security incidents marked critical.
 
-**Status:** recorded on 10 Dec 2026 with `claude-opus-5-5` (90 responses, mean score 95.6%). The workflow
+**Status:** recorded on 11 Dec 2026 with `claude-opus-5-5` (300 responses, mean score 94.7%). Growing the suite from
+30 to 100 cases found a prompt bug the first 30 hid: Opus rated phishing attempts `normal`, failing a critical case in every
+sample, because the prompt's `urgent` rule never mentioned phishing. The prompt now does. The workflow
 below runs as [`evals.yml`](.github/workflows/evals.yml) on any PR that changes the suite, its prompt or its cases.
 
 ### In GitHub Actions
