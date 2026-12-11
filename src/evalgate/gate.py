@@ -52,6 +52,9 @@ def compare(
         c for c in shared + added if (h[c]["critical"] or b.get(c, {}).get("critical")) and h[c]["score"] < 1
     )
 
+    # not a failure of this PR, but main is already broken there and nobody else would see it
+    base_critical = sorted(c for c in shared if b[c]["critical"] and b[c]["score"] < 1)
+
     failures = []
     if removed:
         failures.append(f"{len(removed)} case(s) removed from the suite: {', '.join(removed)}")
@@ -83,6 +86,8 @@ def compare(
     if added:
         lines += [f"{len(added)} new case(s), not in the comparison: {', '.join(added)}", ""]
     lines += [f"- {f}" for f in failures]
+    if base_critical:
+        lines += [f"- note: critical case(s) already failing on base: {', '.join(base_critical)}"]
     regressed = sorted((d, c) for c, d in deltas.items() if d < 0)[:10]
     if regressed:
         lines += ["", "Worst regressions:", ""]
