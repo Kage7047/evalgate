@@ -42,7 +42,8 @@ suite.toml + prompt.md + cases.jsonl
 | a case was removed from the suite | deleting the cases that fail is the easiest way to pass |
 | mean cost per case rose more than 10% | a cheaper-looking prompt can cost more in output tokens |
 
-New cases are reported but not compared. Latency and refusals are reported, not gated.
+New cases are reported but not compared. Latency and refusals are reported, not gated. A critical case that already
+fails on the base is reported as a note: it is not this PR's fault, but otherwise nobody would see that main is broken.
 
 ## Is the gate any good? The controls
 

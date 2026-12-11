@@ -76,3 +76,9 @@ def test_unmarking_a_critical_case_does_not_bypass_it() -> None:
     ok, report = compare(results(BASE, critical=("c03",)), results({**BASE, "c03": 0.0}))
     assert not ok
     assert "critical case(s) not passing every sample: c03" in report
+
+
+def test_a_critical_case_failing_on_base_is_reported_but_does_not_block() -> None:
+    ok, report = compare(results({**BASE, "c03": 0.0}, critical=("c03",)), results(BASE, critical=("c03",)))
+    assert ok
+    assert "critical case(s) already failing on base: c03" in report
