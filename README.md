@@ -42,7 +42,8 @@ suite.toml + prompt.md + cases.jsonl
 | a case was removed from the suite | deleting the cases that fail is the easiest way to pass |
 | mean cost per case rose more than 10% | a cheaper-looking prompt can cost more in output tokens |
 
-New cases are reported but not compared. Latency and refusals are reported, not gated.
+New cases are reported but not compared. Latency and refusals are reported, not gated. A critical case that already
+fails on the base is reported as a note: it is not this PR's fault, but otherwise nobody would see that main is broken.
 
 ## Is the gate any good? The controls
 
@@ -100,11 +101,13 @@ input_per_mtok = 4.0
 output_per_mtok = 20.0
 ```
 
-The example in `examples/triage/` holds 30 fictional support tickets for an invented invoicing app.
-Each is labelled with a category and a priority. Three of them are security incidents marked critical.
+The example in `examples/triage/` holds 100 fictional support tickets for an invented invoicing app.
+Each is labelled with a category and a priority. Nine of them are security incidents marked critical.
 
-**Status:** the example suite is not recorded yet. The first recording and the `evals` workflow below
-land together in the next PR.
+**Status:** recorded on 11 Dec 2026 with `claude-opus-5-5` (300 responses, mean score 94.7%). Growing the suite from
+30 to 100 cases found a prompt bug the first 30 hid: Opus rated phishing attempts `normal`, failing a critical case in every
+sample, because the prompt's `urgent` rule never mentioned phishing. The prompt now does. The workflow
+below runs as [`evals.yml`](.github/workflows/evals.yml) on any PR that changes the suite, its prompt or its cases.
 
 ### In GitHub Actions
 
