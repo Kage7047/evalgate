@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
       - run: uv venv && uv pip install -e ".[dev]"
       - run: echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
       - run: ruff check --output-format github .
@@ -32,7 +32,7 @@ jobs:
         python: ["3.12", "3.14"]
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
       - run: uv venv --python ${{ matrix.python }} && uv pip install -e ".[dev]"
       - run: echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
       - name: tests, including the controls that measure the gate's false-positive rate and power
