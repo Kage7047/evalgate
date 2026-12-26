@@ -1,5 +1,7 @@
 # evalgate
 
+[![ci](https://github.com/Kage7047/evalgate/actions/workflows/ci.yml/badge.svg)](https://github.com/Kage7047/evalgate/actions/workflows/ci.yml)
+
 A CI gate for LLM prompts and models. A pull request that changes a prompt, a model or its parameters
 gets a pass or a block, based on an eval suite. Three design choices set it apart:
 
