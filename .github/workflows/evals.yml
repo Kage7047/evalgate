@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with: { fetch-depth: 0 }
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv venv && uv pip install -e .
       - run: git worktree add /tmp/base "origin/$GITHUB_BASE_REF"
       - run: .venv/bin/evalgate run /tmp/base/examples/triage/suite.toml -o base.json
